@@ -19,9 +19,14 @@
 html { scroll-behavior: smooth; }
 body {
   margin: 0;
-  background:
-  linear-gradient(rgba(5, 9, 19, 0.58), rgba(5, 9, 19, 0.78)),
-  url("5842748603699499360.png") center center / cover fixed;
+  background-color: #090b10;
+  background-image:
+    linear-gradient(rgba(5, 9, 19, 0.42), rgba(5, 9, 19, 0.62)),
+    url("5842748603699499360.png");
+  background-position: center center;
+  background-size: 100% auto;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
   color: var(--text);
   font-family: Georgia, "Times New Roman", serif;
   line-height: 1.8;
@@ -54,12 +59,13 @@ nav a {
   padding: 80px 24px;
 }
 .symbol-image {
-  width: 170px;
-  height: 170px;
+  width: 510px;
+  height: 510px;
+  max-width: 90vw;
   object-fit: contain;
   display: block;
   margin-bottom: 42px;
-  filter: drop-shadow(0 0 18px rgba(190, 210, 255, 0.18));
+  filter: drop-shadow(0 0 22px rgba(190, 210, 255, 0.2));
 }
 h1 {
   font-family: Arial, sans-serif;
