@@ -1,0 +1,16 @@
+{
+  "name": "SILENCE",
+  "symbol": "SIL",
+  "description": "SILENCE — a question, not a promise.",
+  "image": "https://raw.githubusercontent.com/YstasyotAlexa/silence-project/main/1123.png",
+  "external_url": "https://ystasyotalexa.github.io/silence-project/",
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/YstasyotAlexa/silence-project/main/1123.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}
