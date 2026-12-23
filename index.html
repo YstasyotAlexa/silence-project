@@ -194,6 +194,32 @@ footer {
   .social-links {
     gap: 14px;
   }
+} 
+.footer-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  width: 100%;
+  margin: 20px auto;
+}
+
+.footer-links a {
+  color: #aaaaaa;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.footer-links a:hover {
+  color: #ffffff;
+}
+
+@media (max-width: 600px) {
+  .footer-links {
+    gap: 18px;
+  }
 }  
 </style>
 </head>
@@ -305,23 +331,16 @@ A question, not a promise.
   <p>THE BEGINNING</p>
 </footer>
   
-<div class="eyebrow">CONTACT</div>
-<p>
-  <a href="mailto:31silence13@gmail.com">
-    31silence13@gmail.com
- </a>
-  <div class="social-links">
+<div class="footer-links">
+  <a href="mailto:31silence13@gmail.com">Email</a>
+
   <a href="https://t.me/silencetoken"
      target="_blank"
-     rel="noopener noreferrer">
-    Telegram
-  </a>
+     rel="noopener noreferrer">Telegram</a>
 
   <a href="https://x.com/31silence13"
      target="_blank"
-     rel="noopener noreferrer">
-    X
-  </a>
+     rel="noopener noreferrer">X</a>
 </div>
 </p>
 
