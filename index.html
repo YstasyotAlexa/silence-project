@@ -144,6 +144,31 @@ footer {
   section { padding: 70px 24px; }
   .story { font-size: 17px; }
 }
+/* Keep long addresses inside the token panel */
+.token {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+}
+
+.token p,
+.token .wallet-address {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
+.token-info {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+}
+
+@media (max-width: 600px) {
+    .token {
+        padding: 20px;
+    }
+}  
 </style>
 </head>
 <body>
