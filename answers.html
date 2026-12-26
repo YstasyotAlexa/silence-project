@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SILENCE — Answers</title>
+  <style>
+:root {
+  --bg: #090b10;
+  --panel: #111722;
+  --text: #e9edf2;
+  --muted: #8994a4;
+  --line: #273140;
+  --accent: #b8c4d5;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background-color: #090b10;
+  background-image:
+    linear-gradient(rgba(5, 9, 19, 0.42), rgba(5, 9, 19, 0.62)),
+    url("5842748603699499360.png");
+  background-position: center center;
+  background-size: 100% auto;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: var(--text);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.8;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 8%;
+  border-bottom: 1px solid var(--line);
+  font-family: Arial, sans-serif;
+}
+nav .brand {
+  letter-spacing: 7px;
+  font-size: 14px;
+}
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+.hero {
+  min-height: 82vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 80px 24px;
+}
+.symbol-image {
+  width: 290px;
+  height: 290px;
+  max-width: 90vw;
+  object-fit: contain;
+  display: block;
+  margin-bottom: 42px;
+  filter: drop-shadow(0 0 22px rgba(190, 210, 255, 0.2));
+}
+h1 {
+  font-family: Arial, sans-serif;
+  font-size: clamp(38px, 8vw, 76px);
+  font-weight: 300;
+  letter-spacing: 0.28em;
+  margin: 0 0 14px 0;
+}
+.tagline {
+  color: var(--muted);
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+.hero-quote {
+  margin-top: 55px;
+  max-width: 650px;
+  font-size: clamp(19px, 3vw, 27px);
+  font-style: italic;
+  color: #cbd3df;
+}
+section {
+  max-width: 850px;
+  margin: auto;
+  padding: 95px 28px;
+  border-top: 1px solid var(--line);
+}
+.eyebrow {
+  color: var(--muted);
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+}
+h2 {
+  font-size: 32px;
+  font-weight: 400;
+  margin: 0 0 30px;
+}
+.story {
+  font-size: 19px;
+  color: #cbd3df;
+  line-height: 2;
+}
+.manifesto {
+  text-align: center;
+  font-size: clamp(23px, 4vw, 36px);
+  font-style: italic;
+  padding: 35px 0;
+}
+.token {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: 30px;
+  margin-top: 25px;
+}
+.token p {
+  color: var(--muted);
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+footer {
+  border-top: 1px solid var(--line);
+  text-align: center;
+  padding: 45px 20px;
+  color: var(--muted);
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+@media (max-width: 600px) {
+  nav { padding: 20px; }
+  nav a { font-size: 10px; }
+  section { padding: 70px 24px; }
+  .story { font-size: 17px; }
+}
+/* Keep long addresses inside the token panel */
+.token {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+}
+
+.token p,
+.token .wallet-address {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
+.token-info {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+}
+
+@media (max-width: 600px) {
+    .token {
+        padding: 20px;
+    }
+} 
+.social-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 16px;
+}
+
+.social-links a {
+  color: #ffffff;
+  text-decoration: none;
+  opacity: 0.8;
+  transition: opacity 0.2s ease;
+}
+
+.social-links a:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .social-links {
+    gap: 14px;
+  }
+} 
+.footer-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  width: 100%;
+  margin: 20px auto;
+}
+
+.footer-links a {
+  color: #aaaaaa;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.footer-links a:hover {
+  color: #ffffff;
+}
+
+@media (max-width: 600px) {
+  .footer-links {
+    gap: 18px;
+  }
+}  
+</style>
+</head>
+<body>
+<section>
+  <div class="eyebrow">The question of silence</div>
+  <h2>Answers</h2>
+  <p>What do you hear when everything goes quiet?</p>
+
+  <p class="story"><strong>№1</strong><br>“Answer text here.”</p>
+
+  <p><a href="index.html">Back to SILENCE</a></p>
+</section>
+</body>
+</html>
